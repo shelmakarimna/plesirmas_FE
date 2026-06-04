@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <domain-config>
+        <domain name="sharedpref">
+            <path name="androidx.datastore.preferences">
+                <includePath name="*" />
+            </path>
+        </domain>
+        <domain name="file">
+            <excludePath name="cache" />
+            <excludePath name="tmp" />
+        </domain>
+        <domain name="database">
+            <excludePath name="*.db-wal" />
+            <excludePath name="*.db-shm" />
+        </domain>
+    </domain-config>
+</data-extraction-rules>

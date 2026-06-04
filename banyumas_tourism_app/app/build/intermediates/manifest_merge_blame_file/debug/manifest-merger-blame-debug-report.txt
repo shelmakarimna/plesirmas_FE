@@ -1,0 +1,206 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.banyumas.tourism"
+4    android:versionCode="1"
+5    android:versionName="1.0.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="21"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->D:\XI_PPLG_2\banyumas_tourism_app (4)\banyumas_tourism_app\app\src\main\AndroidManifest.xml:4:5-66
+11-->D:\XI_PPLG_2\banyumas_tourism_app (4)\banyumas_tourism_app\app\src\main\AndroidManifest.xml:4:22-64
+12    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+12-->D:\XI_PPLG_2\banyumas_tourism_app (4)\banyumas_tourism_app\app\src\main\AndroidManifest.xml:5:5-79
+12-->D:\XI_PPLG_2\banyumas_tourism_app (4)\banyumas_tourism_app\app\src\main\AndroidManifest.xml:5:22-76
+13
+14    <permission
+14-->[androidx.core:core:1.10.1] C:\Users\ACER\.gradle\caches\transforms-3\49a16090fd261c8a522081539876519f\transformed\core-1.10.1\AndroidManifest.xml:22:5-24:47
+15        android:name="com.banyumas.tourism.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+15-->[androidx.core:core:1.10.1] C:\Users\ACER\.gradle\caches\transforms-3\49a16090fd261c8a522081539876519f\transformed\core-1.10.1\AndroidManifest.xml:23:9-81
+16        android:protectionLevel="signature" />
+16-->[androidx.core:core:1.10.1] C:\Users\ACER\.gradle\caches\transforms-3\49a16090fd261c8a522081539876519f\transformed\core-1.10.1\AndroidManifest.xml:24:9-44
+17
+18    <uses-permission android:name="com.banyumas.tourism.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+18-->[androidx.core:core:1.10.1] C:\Users\ACER\.gradle\caches\transforms-3\49a16090fd261c8a522081539876519f\transformed\core-1.10.1\AndroidManifest.xml:26:5-97
+18-->[androidx.core:core:1.10.1] C:\Users\ACER\.gradle\caches\transforms-3\49a16090fd261c8a522081539876519f\transformed\core-1.10.1\AndroidManifest.xml:26:22-94
+19
+20    <application
+20-->D:\XI_PPLG_2\banyumas_tourism_app (4)\banyumas_tourism_app\app\src\main\AndroidManifest.xml:7:5-62:19
+21        android:allowBackup="true"
+21-->D:\XI_PPLG_2\banyumas_tourism_app (4)\banyumas_tourism_app\app\src\main\AndroidManifest.xml:8:9-35
+22        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+22-->[androidx.core:core:1.10.1] C:\Users\ACER\.gradle\caches\transforms-3\49a16090fd261c8a522081539876519f\transformed\core-1.10.1\AndroidManifest.xml:28:18-86
+23        android:dataExtractionRules="@xml/data_extraction_rules"
+23-->D:\XI_PPLG_2\banyumas_tourism_app (4)\banyumas_tourism_app\app\src\main\AndroidManifest.xml:9:9-65
+24        android:debuggable="true"
+25        android:extractNativeLibs="true"
+26        android:fullBackupContent="@xml/backup_rules"
+26-->D:\XI_PPLG_2\banyumas_tourism_app (4)\banyumas_tourism_app\app\src\main\AndroidManifest.xml:10:9-54
+27        android:icon="@mipmap/ic_launcher"
+27-->D:\XI_PPLG_2\banyumas_tourism_app (4)\banyumas_tourism_app\app\src\main\AndroidManifest.xml:11:9-43
+28        android:label="@string/app_name"
+28-->D:\XI_PPLG_2\banyumas_tourism_app (4)\banyumas_tourism_app\app\src\main\AndroidManifest.xml:12:9-41
+29        android:networkSecurityConfig="@xml/network_security_config"
+29-->D:\XI_PPLG_2\banyumas_tourism_app (4)\banyumas_tourism_app\app\src\main\AndroidManifest.xml:15:9-69
+30        android:roundIcon="@mipmap/ic_launcher_round"
+30-->D:\XI_PPLG_2\banyumas_tourism_app (4)\banyumas_tourism_app\app\src\main\AndroidManifest.xml:13:9-54
+31        android:supportsRtl="false"
+31-->D:\XI_PPLG_2\banyumas_tourism_app (4)\banyumas_tourism_app\app\src\main\AndroidManifest.xml:14:9-36
+32        android:testOnly="true"
+33        android:theme="@style/Theme.BanyumasTourism"
+33-->D:\XI_PPLG_2\banyumas_tourism_app (4)\banyumas_tourism_app\app\src\main\AndroidManifest.xml:17:9-53
+34        android:usesCleartextTraffic="true" >
+34-->D:\XI_PPLG_2\banyumas_tourism_app (4)\banyumas_tourism_app\app\src\main\AndroidManifest.xml:16:9-44
+35
+36        <!-- SPLASH SCREEN -->
+37        <activity
+37-->D:\XI_PPLG_2\banyumas_tourism_app (4)\banyumas_tourism_app\app\src\main\AndroidManifest.xml:20:9-31:20
+38            android:name="com.banyumas.tourism.ui.splash.SplashActivity"
+38-->D:\XI_PPLG_2\banyumas_tourism_app (4)\banyumas_tourism_app\app\src\main\AndroidManifest.xml:21:13-53
+39            android:exported="true"
+39-->D:\XI_PPLG_2\banyumas_tourism_app (4)\banyumas_tourism_app\app\src\main\AndroidManifest.xml:22:13-36
+40            android:theme="@style/Theme.BanyumasTourism.NoActionBar" >
+40-->D:\XI_PPLG_2\banyumas_tourism_app (4)\banyumas_tourism_app\app\src\main\AndroidManifest.xml:23:13-69
+41            <intent-filter>
+41-->D:\XI_PPLG_2\banyumas_tourism_app (4)\banyumas_tourism_app\app\src\main\AndroidManifest.xml:25:13-29:29
+42                <action android:name="android.intent.action.MAIN" />
+42-->D:\XI_PPLG_2\banyumas_tourism_app (4)\banyumas_tourism_app\app\src\main\AndroidManifest.xml:26:17-69
+42-->D:\XI_PPLG_2\banyumas_tourism_app (4)\banyumas_tourism_app\app\src\main\AndroidManifest.xml:26:25-66
+43
+44                <category android:name="android.intent.category.LAUNCHER" />
+44-->D:\XI_PPLG_2\banyumas_tourism_app (4)\banyumas_tourism_app\app\src\main\AndroidManifest.xml:28:17-77
+44-->D:\XI_PPLG_2\banyumas_tourism_app (4)\banyumas_tourism_app\app\src\main\AndroidManifest.xml:28:27-74
+45            </intent-filter>
+46        </activity>
+47
+48        <!-- MAIN -->
+49        <activity
+49-->D:\XI_PPLG_2\banyumas_tourism_app (4)\banyumas_tourism_app\app\src\main\AndroidManifest.xml:34:9-37:72
+50            android:name="com.banyumas.tourism.ui.main.MainActivity"
+50-->D:\XI_PPLG_2\banyumas_tourism_app (4)\banyumas_tourism_app\app\src\main\AndroidManifest.xml:35:13-49
+51            android:exported="false"
+51-->D:\XI_PPLG_2\banyumas_tourism_app (4)\banyumas_tourism_app\app\src\main\AndroidManifest.xml:36:13-37
+52            android:theme="@style/Theme.BanyumasTourism.NoActionBar" />
+52-->D:\XI_PPLG_2\banyumas_tourism_app (4)\banyumas_tourism_app\app\src\main\AndroidManifest.xml:37:13-69
+53
+54        <!-- LOGIN -->
+55        <activity
+55-->D:\XI_PPLG_2\banyumas_tourism_app (4)\banyumas_tourism_app\app\src\main\AndroidManifest.xml:40:9-43:72
+56            android:name="com.banyumas.tourism.ui.login.LoginActivity"
+56-->D:\XI_PPLG_2\banyumas_tourism_app (4)\banyumas_tourism_app\app\src\main\AndroidManifest.xml:41:13-51
+57            android:exported="false"
+57-->D:\XI_PPLG_2\banyumas_tourism_app (4)\banyumas_tourism_app\app\src\main\AndroidManifest.xml:42:13-37
+58            android:theme="@style/Theme.BanyumasTourism.NoActionBar" />
+58-->D:\XI_PPLG_2\banyumas_tourism_app (4)\banyumas_tourism_app\app\src\main\AndroidManifest.xml:43:13-69
+59
+60        <!-- REGISTER -->
+61        <activity
+61-->D:\XI_PPLG_2\banyumas_tourism_app (4)\banyumas_tourism_app\app\src\main\AndroidManifest.xml:46:9-49:72
+62            android:name="com.banyumas.tourism.ui.register.RegisterActivity"
+62-->D:\XI_PPLG_2\banyumas_tourism_app (4)\banyumas_tourism_app\app\src\main\AndroidManifest.xml:47:13-57
+63            android:exported="false"
+63-->D:\XI_PPLG_2\banyumas_tourism_app (4)\banyumas_tourism_app\app\src\main\AndroidManifest.xml:48:13-37
+64            android:theme="@style/Theme.BanyumasTourism.NoActionBar" />
+64-->D:\XI_PPLG_2\banyumas_tourism_app (4)\banyumas_tourism_app\app\src\main\AndroidManifest.xml:49:13-69
+65
+66        <!-- DETAIL -->
+67        <activity
+67-->D:\XI_PPLG_2\banyumas_tourism_app (4)\banyumas_tourism_app\app\src\main\AndroidManifest.xml:52:9-55:72
+68            android:name="com.banyumas.tourism.ui.detail.DetailActivity"
+68-->D:\XI_PPLG_2\banyumas_tourism_app (4)\banyumas_tourism_app\app\src\main\AndroidManifest.xml:53:13-53
+69            android:exported="false"
+69-->D:\XI_PPLG_2\banyumas_tourism_app (4)\banyumas_tourism_app\app\src\main\AndroidManifest.xml:54:13-37
+70            android:theme="@style/Theme.BanyumasTourism.NoActionBar" />
+70-->D:\XI_PPLG_2\banyumas_tourism_app (4)\banyumas_tourism_app\app\src\main\AndroidManifest.xml:55:13-69
+71
+72        <!-- RATING -->
+73        <activity
+73-->D:\XI_PPLG_2\banyumas_tourism_app (4)\banyumas_tourism_app\app\src\main\AndroidManifest.xml:58:9-60:40
+74            android:name="com.banyumas.tourism.ui.rating.RatingActivity"
+74-->D:\XI_PPLG_2\banyumas_tourism_app (4)\banyumas_tourism_app\app\src\main\AndroidManifest.xml:59:13-53
+75            android:exported="false" />
+75-->D:\XI_PPLG_2\banyumas_tourism_app (4)\banyumas_tourism_app\app\src\main\AndroidManifest.xml:60:13-37
+76
+77        <provider
+77-->[androidx.emoji2:emoji2:1.2.0] C:\Users\ACER\.gradle\caches\transforms-3\c3e6b7e0e76d5240c160b62356b20e25\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+78            android:name="androidx.startup.InitializationProvider"
+78-->[androidx.emoji2:emoji2:1.2.0] C:\Users\ACER\.gradle\caches\transforms-3\c3e6b7e0e76d5240c160b62356b20e25\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:25:13-67
+79            android:authorities="com.banyumas.tourism.androidx-startup"
+79-->[androidx.emoji2:emoji2:1.2.0] C:\Users\ACER\.gradle\caches\transforms-3\c3e6b7e0e76d5240c160b62356b20e25\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:26:13-68
+80            android:exported="false" >
+80-->[androidx.emoji2:emoji2:1.2.0] C:\Users\ACER\.gradle\caches\transforms-3\c3e6b7e0e76d5240c160b62356b20e25\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:27:13-37
+81            <meta-data
+81-->[androidx.emoji2:emoji2:1.2.0] C:\Users\ACER\.gradle\caches\transforms-3\c3e6b7e0e76d5240c160b62356b20e25\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+82                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+82-->[androidx.emoji2:emoji2:1.2.0] C:\Users\ACER\.gradle\caches\transforms-3\c3e6b7e0e76d5240c160b62356b20e25\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:30:17-75
+83                android:value="androidx.startup" />
+83-->[androidx.emoji2:emoji2:1.2.0] C:\Users\ACER\.gradle\caches\transforms-3\c3e6b7e0e76d5240c160b62356b20e25\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:31:17-49
+84            <meta-data
+84-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\ACER\.gradle\caches\transforms-3\bcd1b2fc913ec7a2cc3055c556129617\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:29:13-31:52
+85                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+85-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\ACER\.gradle\caches\transforms-3\bcd1b2fc913ec7a2cc3055c556129617\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:30:17-78
+86                android:value="androidx.startup" />
+86-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\ACER\.gradle\caches\transforms-3\bcd1b2fc913ec7a2cc3055c556129617\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:31:17-49
+87            <meta-data
+87-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ACER\.gradle\caches\transforms-3\0958391ed1bbaffea09c8dbd0d330037\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+88                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+88-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ACER\.gradle\caches\transforms-3\0958391ed1bbaffea09c8dbd0d330037\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+89                android:value="androidx.startup" />
+89-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ACER\.gradle\caches\transforms-3\0958391ed1bbaffea09c8dbd0d330037\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+90        </provider>
+91
+92        <uses-library
+92-->[androidx.window:window:1.0.0] C:\Users\ACER\.gradle\caches\transforms-3\699dcc7d635ccdf6600a93a4e2653bde\transformed\jetified-window-1.0.0\AndroidManifest.xml:25:9-27:40
+93            android:name="androidx.window.extensions"
+93-->[androidx.window:window:1.0.0] C:\Users\ACER\.gradle\caches\transforms-3\699dcc7d635ccdf6600a93a4e2653bde\transformed\jetified-window-1.0.0\AndroidManifest.xml:26:13-54
+94            android:required="false" />
+94-->[androidx.window:window:1.0.0] C:\Users\ACER\.gradle\caches\transforms-3\699dcc7d635ccdf6600a93a4e2653bde\transformed\jetified-window-1.0.0\AndroidManifest.xml:27:13-37
+95        <uses-library
+95-->[androidx.window:window:1.0.0] C:\Users\ACER\.gradle\caches\transforms-3\699dcc7d635ccdf6600a93a4e2653bde\transformed\jetified-window-1.0.0\AndroidManifest.xml:28:9-30:40
+96            android:name="androidx.window.sidecar"
+96-->[androidx.window:window:1.0.0] C:\Users\ACER\.gradle\caches\transforms-3\699dcc7d635ccdf6600a93a4e2653bde\transformed\jetified-window-1.0.0\AndroidManifest.xml:29:13-51
+97            android:required="false" />
+97-->[androidx.window:window:1.0.0] C:\Users\ACER\.gradle\caches\transforms-3\699dcc7d635ccdf6600a93a4e2653bde\transformed\jetified-window-1.0.0\AndroidManifest.xml:30:13-37
+98
+99        <receiver
+99-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ACER\.gradle\caches\transforms-3\0958391ed1bbaffea09c8dbd0d330037\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+100            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+100-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ACER\.gradle\caches\transforms-3\0958391ed1bbaffea09c8dbd0d330037\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+101            android:directBootAware="false"
+101-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ACER\.gradle\caches\transforms-3\0958391ed1bbaffea09c8dbd0d330037\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+102            android:enabled="true"
+102-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ACER\.gradle\caches\transforms-3\0958391ed1bbaffea09c8dbd0d330037\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+103            android:exported="true"
+103-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ACER\.gradle\caches\transforms-3\0958391ed1bbaffea09c8dbd0d330037\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+104            android:permission="android.permission.DUMP" >
+104-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ACER\.gradle\caches\transforms-3\0958391ed1bbaffea09c8dbd0d330037\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+105            <intent-filter>
+105-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ACER\.gradle\caches\transforms-3\0958391ed1bbaffea09c8dbd0d330037\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+106                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+106-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ACER\.gradle\caches\transforms-3\0958391ed1bbaffea09c8dbd0d330037\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+106-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ACER\.gradle\caches\transforms-3\0958391ed1bbaffea09c8dbd0d330037\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+107            </intent-filter>
+108            <intent-filter>
+108-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ACER\.gradle\caches\transforms-3\0958391ed1bbaffea09c8dbd0d330037\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+109                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+109-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ACER\.gradle\caches\transforms-3\0958391ed1bbaffea09c8dbd0d330037\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+109-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ACER\.gradle\caches\transforms-3\0958391ed1bbaffea09c8dbd0d330037\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+110            </intent-filter>
+111            <intent-filter>
+111-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ACER\.gradle\caches\transforms-3\0958391ed1bbaffea09c8dbd0d330037\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+112                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+112-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ACER\.gradle\caches\transforms-3\0958391ed1bbaffea09c8dbd0d330037\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+112-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ACER\.gradle\caches\transforms-3\0958391ed1bbaffea09c8dbd0d330037\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+113            </intent-filter>
+114            <intent-filter>
+114-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ACER\.gradle\caches\transforms-3\0958391ed1bbaffea09c8dbd0d330037\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+115                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+115-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ACER\.gradle\caches\transforms-3\0958391ed1bbaffea09c8dbd0d330037\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+115-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\ACER\.gradle\caches\transforms-3\0958391ed1bbaffea09c8dbd0d330037\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+116            </intent-filter>
+117        </receiver>
+118    </application>
+119
+120</manifest>

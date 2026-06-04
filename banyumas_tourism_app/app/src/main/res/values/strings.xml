@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Banyumas Tourism</string>
+
+    <!-- Splash Screen -->
+    <string name="splash_title">Wisatah Banyumas</string>
+    <string name="splash_subtitle">Jelajahi Keindahan Alam</string>
+
+    <!-- Login Screen -->
+    <string name="login_title">Selamat Datang</string>
+    <string name="login_subtitle">Masuk ke akun Anda</string>
+    <string name="login_email_hint">Email</string>
+    <string name="login_password_hint">Password</string>
+    <string name="login_button">Masuk</string>
+    <string name="login_register_prompt">Belum punya akun? <b>Daftar di sini</b></string>
+    <string name="login_error_empty">Email dan password tidak boleh kosong</string>
+    <string name="login_error_invalid">Email atau password salah</string>
+
+    <!-- Register Screen -->
+    <string name="register_title">Buat Akun Baru</string>
+    <string name="register_name_hint">Nama Lengkap</string>
+    <string name="register_email_hint">Email</string>
+    <string name="register_password_hint">Password</string>
+    <string name="register_confirm_password_hint">Konfirmasi Password</string>
+    <string name="register_button">Daftar</string>
+    <string name="register_login_prompt">Sudah punya akun? <b>Masuk di sini</b></string>
+    <string name="register_error_empty">Semua field harus diisi</string>
+    <string name="register_error_password_mismatch">Password tidak cocok</string>
+    <string name="register_success">Pendaftaran berhasil! Silakan masuk</string>
+
+    <!-- Home Screen -->
+    <string name="home_search_hint">Cari wisata…</string>
+    <string name="home_promo_title">Promo Eksklusif</string>
+    <string name="home_category_title">Kategori</string>
+    <string name="home_see_more">Lihat Semua</string>
+    <string name="home_list_title">Wisata Populer</string>
+
+    <!-- Categories -->
+    <string name="category_forest">Hutan</string>
+    <string name="category_waterfall">Curug</string>
+    <string name="category_mountain">Pegunungan</string>
+    <string name="category_hot_spring">Pemandian Air Panas</string>
+    <string name="category_camping">Camping</string>
+    <string name="category_park">Taman</string>
+    <string name="category_family">Wisata Keluarga</string>
+    <string name="category_history">Sejarah</string>
+    <string name="category_religion">Religi</string>
+    <string name="category_food">Kuliner</string>
+    <string name="category_hidden_gem">Hidden Gem</string>
+    <string name="category_village">Desa Wisata</string>
+    <string name="category_adventure">Petualangan</string>
+    <string name="category_education">Edukasi</string>
+
+    <!-- Detail Screen -->
+    <string name="detail_description">Deskripsi</string>
+    <string name="detail_location">Lokasi</string>
+    <string name="detail_ticket_price">Harga Tiket</string>
+    <string name="detail_facilities">Fasilitas</string>
+    <string name="detail_visit_button">Kunjungi Sekarang</string>
+    <string name="detail_add_favorite">Tambah ke Favorit</string>
+    <string name="detail_remove_favorite">Hapus dari Favorit</string>
+    <string name="detail_share">Bagikan</string>
+
+    <!-- Favorite Screen -->
+    <string name="favorite_title">Favorit Saya</string>
+    <string name="favorite_empty">Belum ada favorit</string>
+    <string name="favorite_empty_subtitle">Tambahkan wisata ke favorit untuk melihatnya di sini</string>
+
+    <!-- Profile Screen -->
+    <string name="profile_title">Profil</string>
+    <string name="profile_edit">Edit Profil</string>
+    <string name="profile_logout">Keluar</string>
+    <string name="profile_about">Tentang Aplikasi</string>
+    <string name="profile_settings">Pengaturan</string>
+    <string name="profile_logout_confirm">Apakah Anda yakin ingin keluar?</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Beranda</string>
+    <string name="nav_favorite">Favorit</string>
+    <string name="nav_explore">Jelajah</string>
+    <string name="nav_profile">Profil</string>
+
+    <!-- Common -->
+    <string name="ok">Oke</string>
+    <string name="cancel">Batal</string>
+    <string name="yes">Ya</string>
+    <string name="no">Tidak</string>
+    <string name="loading">Memuat…</string>
+    <string name="no_internet">Tidak ada koneksi internet</string>
+</resources>

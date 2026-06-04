@@ -1,0 +1,66 @@
+[
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.5\\com.banyumas.tourism.app-mergeDebugResources-53:\\layout\\activity_rating.xml",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.5\\com.banyumas.tourism.app-main-56:\\layout\\activity_rating.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.5\\com.banyumas.tourism.app-mergeDebugResources-53:\\layout\\fragment_explore.xml",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.5\\com.banyumas.tourism.app-main-56:\\layout\\fragment_explore.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.5\\com.banyumas.tourism.app-mergeDebugResources-53:\\layout\\activity_login.xml",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.5\\com.banyumas.tourism.app-main-56:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.5\\com.banyumas.tourism.app-mergeDebugResources-53:\\layout\\fragment_profile.xml",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.5\\com.banyumas.tourism.app-main-56:\\layout\\fragment_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.5\\com.banyumas.tourism.app-mergeDebugResources-53:\\layout\\item_promo.xml",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.5\\com.banyumas.tourism.app-main-56:\\layout\\item_promo.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.5\\com.banyumas.tourism.app-mergeDebugResources-53:\\layout\\activity_register.xml",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.5\\com.banyumas.tourism.app-main-56:\\layout\\activity_register.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.5\\com.banyumas.tourism.app-mergeDebugResources-53:\\layout\\item_wisata.xml",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.5\\com.banyumas.tourism.app-main-56:\\layout\\item_wisata.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.5\\com.banyumas.tourism.app-mergeDebugResources-53:\\layout\\item_category.xml",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.5\\com.banyumas.tourism.app-main-56:\\layout\\item_category.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.5\\com.banyumas.tourism.app-mergeDebugResources-53:\\layout\\item_favorite.xml",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.5\\com.banyumas.tourism.app-main-56:\\layout\\item_favorite.xml"
+    },
+    {
+        "merged": "com.banyumas.tourism.app-mergeDebugResources-53:/layout/item_promo.xml",
+        "source": "com.banyumas.tourism.app-main-56:/layout/item_promo.xml"
+    },
+    {
+        "merged": "com.banyumas.tourism.app-mergeDebugResources-53:/layout/fragment_home.xml",
+        "source": "com.banyumas.tourism.app-main-56:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.5\\com.banyumas.tourism.app-mergeDebugResources-53:\\layout\\fragment_favorite.xml",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.5\\com.banyumas.tourism.app-main-56:\\layout\\fragment_favorite.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.5\\com.banyumas.tourism.app-mergeDebugResources-53:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.5\\com.banyumas.tourism.app-main-56:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.5\\com.banyumas.tourism.app-mergeDebugResources-53:\\layout\\activity_splash.xml",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.5\\com.banyumas.tourism.app-main-56:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.5\\com.banyumas.tourism.app-mergeDebugResources-53:\\layout\\fragment_home.xml",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.5\\com.banyumas.tourism.app-main-56:\\layout\\fragment_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\ACER\\.gradle\\daemon\\8.5\\com.banyumas.tourism.app-mergeDebugResources-53:\\layout\\activity_detail.xml",
+        "source": "C:\\Users\\ACER\\.gradle\\daemon\\8.5\\com.banyumas.tourism.app-main-56:\\layout\\activity_detail.xml"
+    }
+]

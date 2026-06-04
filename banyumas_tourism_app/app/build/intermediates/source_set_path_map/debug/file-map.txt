@@ -1,0 +1,56 @@
+com.banyumas.tourism.app-navigation-common-2.6.0-0 C:\Users\ACER\.gradle\caches\transforms-3\03b7384636373c982494564dc69ae2f2\transformed\navigation-common-2.6.0\res
+com.banyumas.tourism.app-jetified-profileinstaller-1.3.0-1 C:\Users\ACER\.gradle\caches\transforms-3\0958391ed1bbaffea09c8dbd0d330037\transformed\jetified-profileinstaller-1.3.0\res
+com.banyumas.tourism.app-material-1.9.0-2 C:\Users\ACER\.gradle\caches\transforms-3\0984b3c5ce8264565bef0ecd070fc890\transformed\material-1.9.0\res
+com.banyumas.tourism.app-jetified-startup-runtime-1.1.1-3 C:\Users\ACER\.gradle\caches\transforms-3\0c54c3ca6a3b302da1596f5c39ddc6c7\transformed\jetified-startup-runtime-1.1.1\res
+com.banyumas.tourism.app-coordinatorlayout-1.1.0-4 C:\Users\ACER\.gradle\caches\transforms-3\179fabef237f7ffe85a32c9237583059\transformed\coordinatorlayout-1.1.0\res
+com.banyumas.tourism.app-jetified-annotation-experimental-1.3.0-5 C:\Users\ACER\.gradle\caches\transforms-3\1c1aecfb2aedd796e7d9969883bed7a7\transformed\jetified-annotation-experimental-1.3.0\res
+com.banyumas.tourism.app-jetified-emoji2-views-helper-1.2.0-6 C:\Users\ACER\.gradle\caches\transforms-3\2910602e346cd074a0d7a605464ab721\transformed\jetified-emoji2-views-helper-1.2.0\res
+com.banyumas.tourism.app-fragment-1.6.0-7 C:\Users\ACER\.gradle\caches\transforms-3\2ae592119cd9a4c6f31a05b0257277a2\transformed\fragment-1.6.0\res
+com.banyumas.tourism.app-navigation-ui-2.6.0-8 C:\Users\ACER\.gradle\caches\transforms-3\2e0635ce1f8ac91bd7421b6ab8377cce\transformed\navigation-ui-2.6.0\res
+com.banyumas.tourism.app-navigation-ui-ktx-2.6.0-9 C:\Users\ACER\.gradle\caches\transforms-3\2edaf661c188518b3fe48c9210fc1dee\transformed\navigation-ui-ktx-2.6.0\res
+com.banyumas.tourism.app-jetified-activity-1.6.1-10 C:\Users\ACER\.gradle\caches\transforms-3\311484b09ff3dc9f895fee97810e1331\transformed\jetified-activity-1.6.1\res
+com.banyumas.tourism.app-jetified-savedstate-ktx-1.2.1-11 C:\Users\ACER\.gradle\caches\transforms-3\33cad04f0c5303d554c42ac9433b9447\transformed\jetified-savedstate-ktx-1.2.1\res
+com.banyumas.tourism.app-navigation-common-ktx-2.6.0-12 C:\Users\ACER\.gradle\caches\transforms-3\3c3f801d21102ec6b06583ae433142f7\transformed\navigation-common-ktx-2.6.0\res
+com.banyumas.tourism.app-cardview-1.0.0-13 C:\Users\ACER\.gradle\caches\transforms-3\3f164f16cafd5f6f5b441257437618a5\transformed\cardview-1.0.0\res
+com.banyumas.tourism.app-jetified-customview-poolingcontainer-1.0.0-14 C:\Users\ACER\.gradle\caches\transforms-3\43899df99b94614cd72fca20d5ba29b2\transformed\jetified-customview-poolingcontainer-1.0.0\res
+com.banyumas.tourism.app-navigation-runtime-ktx-2.6.0-15 C:\Users\ACER\.gradle\caches\transforms-3\46c3acfc1d402a28a7b9a1c933f852d1\transformed\navigation-runtime-ktx-2.6.0\res
+com.banyumas.tourism.app-core-1.10.1-16 C:\Users\ACER\.gradle\caches\transforms-3\49a16090fd261c8a522081539876519f\transformed\core-1.10.1\res
+com.banyumas.tourism.app-navigation-fragment-2.6.0-17 C:\Users\ACER\.gradle\caches\transforms-3\52a07ca7890377ebbc0917a38235f292\transformed\navigation-fragment-2.6.0\res
+com.banyumas.tourism.app-jetified-lifecycle-viewmodel-ktx-2.6.1-18 C:\Users\ACER\.gradle\caches\transforms-3\5ec1258d1116230729a64f41bf75ac54\transformed\jetified-lifecycle-viewmodel-ktx-2.6.1\res
+com.banyumas.tourism.app-jetified-shimmer-0.5.0-19 C:\Users\ACER\.gradle\caches\transforms-3\6766cc99c06047268cc36b8b122873d5\transformed\jetified-shimmer-0.5.0\res
+com.banyumas.tourism.app-jetified-window-1.0.0-20 C:\Users\ACER\.gradle\caches\transforms-3\699dcc7d635ccdf6600a93a4e2653bde\transformed\jetified-window-1.0.0\res
+com.banyumas.tourism.app-navigation-runtime-2.6.0-21 C:\Users\ACER\.gradle\caches\transforms-3\6ab8d2e7ae5bc4d9dffb4e0e6c752b77\transformed\navigation-runtime-2.6.0\res
+com.banyumas.tourism.app-appcompat-1.6.1-22 C:\Users\ACER\.gradle\caches\transforms-3\70631461f10e157e37c3965623f15709\transformed\appcompat-1.6.1\res
+com.banyumas.tourism.app-jetified-lifecycle-viewmodel-savedstate-2.6.1-23 C:\Users\ACER\.gradle\caches\transforms-3\729d091d31e19a1a328132fec2dc2b8d\transformed\jetified-lifecycle-viewmodel-savedstate-2.6.1\res
+com.banyumas.tourism.app-jetified-datastore-preferences-1.0.0-24 C:\Users\ACER\.gradle\caches\transforms-3\7b2420a6504529bcfe6c378a7d2200f9\transformed\jetified-datastore-preferences-1.0.0\res
+com.banyumas.tourism.app-jetified-fragment-ktx-1.6.0-25 C:\Users\ACER\.gradle\caches\transforms-3\7cdd969ef95ae378a093cc52570161fd\transformed\jetified-fragment-ktx-1.6.0\res
+com.banyumas.tourism.app-jetified-activity-ktx-1.6.1-26 C:\Users\ACER\.gradle\caches\transforms-3\87f4056712c188b969335d813f6419a4\transformed\jetified-activity-ktx-1.6.1\res
+com.banyumas.tourism.app-recyclerview-1.3.1-27 C:\Users\ACER\.gradle\caches\transforms-3\98111bf9b872129b001bbcc72952a0b4\transformed\recyclerview-1.3.1\res
+com.banyumas.tourism.app-lifecycle-runtime-2.6.1-28 C:\Users\ACER\.gradle\caches\transforms-3\9b2c88d809434e9b1925d276c04f96ff\transformed\lifecycle-runtime-2.6.1\res
+com.banyumas.tourism.app-drawerlayout-1.1.1-29 C:\Users\ACER\.gradle\caches\transforms-3\a1e236010510449c433bb69ea0f31a32\transformed\drawerlayout-1.1.1\res
+com.banyumas.tourism.app-jetified-viewpager2-1.1.0-beta02-30 C:\Users\ACER\.gradle\caches\transforms-3\a25fd54d652ed1568c36102c2967f878\transformed\jetified-viewpager2-1.1.0-beta02\res
+com.banyumas.tourism.app-lifecycle-livedata-2.6.1-31 C:\Users\ACER\.gradle\caches\transforms-3\a50a98eb3ec644d2abb627988091ea0c\transformed\lifecycle-livedata-2.6.1\res
+com.banyumas.tourism.app-jetified-datastore-1.0.0-32 C:\Users\ACER\.gradle\caches\transforms-3\a585394a42cb7b98c229e1345eb47d98\transformed\jetified-datastore-1.0.0\res
+com.banyumas.tourism.app-lifecycle-livedata-core-2.6.1-33 C:\Users\ACER\.gradle\caches\transforms-3\a6dcd13fe913647bf6b59bdc85639933\transformed\lifecycle-livedata-core-2.6.1\res
+com.banyumas.tourism.app-constraintlayout-2.1.4-34 C:\Users\ACER\.gradle\caches\transforms-3\ad0352c600be7f232d7167d1af9df1b7\transformed\constraintlayout-2.1.4\res
+com.banyumas.tourism.app-transition-1.4.1-35 C:\Users\ACER\.gradle\caches\transforms-3\b2116e07435827d462382d0b02f660da\transformed\transition-1.4.1\res
+com.banyumas.tourism.app-jetified-appcompat-resources-1.6.1-36 C:\Users\ACER\.gradle\caches\transforms-3\b3a32084b76d1db626a03731a2264cfb\transformed\jetified-appcompat-resources-1.6.1\res
+com.banyumas.tourism.app-swiperefreshlayout-1.1.0-37 C:\Users\ACER\.gradle\caches\transforms-3\bab40e03f73c3aa2ae5b3b5c95f8e2b2\transformed\swiperefreshlayout-1.1.0\res
+com.banyumas.tourism.app-jetified-lifecycle-process-2.6.1-38 C:\Users\ACER\.gradle\caches\transforms-3\bcd1b2fc913ec7a2cc3055c556129617\transformed\jetified-lifecycle-process-2.6.1\res
+com.banyumas.tourism.app-core-runtime-2.2.0-39 C:\Users\ACER\.gradle\caches\transforms-3\bf75f771ce0c5fa68bd605e8f4b2797f\transformed\core-runtime-2.2.0\res
+com.banyumas.tourism.app-jetified-emoji2-1.2.0-40 C:\Users\ACER\.gradle\caches\transforms-3\c3e6b7e0e76d5240c160b62356b20e25\transformed\jetified-emoji2-1.2.0\res
+com.banyumas.tourism.app-navigation-fragment-ktx-2.6.0-41 C:\Users\ACER\.gradle\caches\transforms-3\cd3eb672835facdf46dbf3d1952e6d07\transformed\navigation-fragment-ktx-2.6.0\res
+com.banyumas.tourism.app-jetified-savedstate-1.2.1-42 C:\Users\ACER\.gradle\caches\transforms-3\d53ddaf499bfbf7f78e67b2219a597d8\transformed\jetified-savedstate-1.2.1\res
+com.banyumas.tourism.app-jetified-core-ktx-1.10.1-43 C:\Users\ACER\.gradle\caches\transforms-3\ddb21d3e76665aaf1a499580bef01176\transformed\jetified-core-ktx-1.10.1\res
+com.banyumas.tourism.app-slidingpanelayout-1.2.0-44 C:\Users\ACER\.gradle\caches\transforms-3\f0a5453bc54229353a8705d6ff8f3fca\transformed\slidingpanelayout-1.2.0\res
+com.banyumas.tourism.app-jetified-lifecycle-livedata-ktx-2.6.1-45 C:\Users\ACER\.gradle\caches\transforms-3\f0a5c257e487f155310c3e74821a452b\transformed\jetified-lifecycle-livedata-ktx-2.6.1\res
+com.banyumas.tourism.app-jetified-lifecycle-runtime-ktx-2.6.1-46 C:\Users\ACER\.gradle\caches\transforms-3\f0ba6346aa6a8648b2fed09e4b090ddb\transformed\jetified-lifecycle-runtime-ktx-2.6.1\res
+com.banyumas.tourism.app-jetified-glide-4.15.1-47 C:\Users\ACER\.gradle\caches\transforms-3\f23a73051c0809dfc82a3bb4996bf2e9\transformed\jetified-glide-4.15.1\res
+com.banyumas.tourism.app-lifecycle-viewmodel-2.6.1-48 C:\Users\ACER\.gradle\caches\transforms-3\fb3e15e71c98081b6e078e03a6cd7577\transformed\lifecycle-viewmodel-2.6.1\res
+com.banyumas.tourism.app-jetified-lifecycle-livedata-core-ktx-2.6.1-49 C:\Users\ACER\.gradle\caches\transforms-3\fe75385d0d49992ff25a96d69bc3923c\transformed\jetified-lifecycle-livedata-core-ktx-2.6.1\res
+com.banyumas.tourism.app-resValues-50 D:\XI_PPLG_2\banyumas_tourism_app (4)\banyumas_tourism_app\app\build\generated\res\resValues\debug
+com.banyumas.tourism.app-packageDebugResources-51 D:\XI_PPLG_2\banyumas_tourism_app (4)\banyumas_tourism_app\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.banyumas.tourism.app-packageDebugResources-52 D:\XI_PPLG_2\banyumas_tourism_app (4)\banyumas_tourism_app\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.banyumas.tourism.app-merged_res-53 D:\XI_PPLG_2\banyumas_tourism_app (4)\banyumas_tourism_app\app\build\intermediates\merged_res\debug
+com.banyumas.tourism.app-debug-54 D:\XI_PPLG_2\banyumas_tourism_app (4)\banyumas_tourism_app\app\src\debug\res
+com.banyumas.tourism.app-main-55 D:\XI_PPLG_2\banyumas_tourism_app (4)\banyumas_tourism_app\app\src\main\res
